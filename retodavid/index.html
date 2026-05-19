@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workspace Inteligente</title>
+
+</head>
+<body>
+
+<div class="card">
+    <h2>Workspace Inteligente</h2>
+    <div id="welcomeMessage" class="welcome-msg"></div>
+
+    <!-- Buscador Temporal -->
+    <div class="input-group">
+        <input type="text" id="searchInput" placeholder="Buscar tarea en esta sesión...">
+    </div>
+
+    <!-- Agregar Tarea -->
+    <div class="input-group">
+        <input type="text" id="todoInput" placeholder="¿Qué vas a lograr hoy?">
+        <button id="addBtn">Agregar</button>
+    </div>
+
+    <!-- Filtros de Sesión -->
+    <div class="filters">
+        <button data-filter="all" class="filter-btn active">Todas</button>
+        <button data-filter="pending" class="filter-btn">Pendientes</button>
+        <button data-filter="completed" class="filter-btn">Completadas</button>
+    </div>
+
+    <!-- Lista -->
+    <ul id="todoList" class="todo-list"></ul>
+</div>
+
+
+<script src="main.js"></script>
+</body>
+</html>
